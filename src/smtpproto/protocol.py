@@ -248,7 +248,8 @@ class SMTPClientProtocol:
     @property
     def extensions(self) -> FrozenSet[str]:
         """The set of extensions advertised by the server."""
-        return self._extensions
+        """TODO: Implement this function"""
+        pass
 
     def authenticate(self, mechanism: str, secret: Optional[str] = None) -> None:
         """
